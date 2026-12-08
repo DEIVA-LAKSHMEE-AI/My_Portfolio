@@ -1,141 +1,119 @@
-# Deiva Lakshmee — AI Portfolio
 
-A world-class, production-ready personal portfolio website built with Next.js 14, TypeScript, Tailwind CSS, and Framer Motion.
+# Deiva Lakshmee | AI & Data Science Portfolio
+
+A personal portfolio showcasing my journey in Artificial Intelligence and Data Science, technical projects, internships, certifications, and skills.
+
+## About Me
+
+I'm an Artificial Intelligence and Data Science student at Rajalakshmi Engineering College, Chennai, interested in building practical solutions using Machine Learning, Natural Language Processing, IoT, and Full-Stack Development.
+
+My work focuses on transforming ideas into real-world applications through experimentation, development, and continuous learning.
 
 ## Tech Stack
 
-- **Framework**: Next.js 14 (App Router, Static Export)
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **Animations**: Framer Motion + GSAP-ready
-- **Icons**: Lucide React
-- **Typing**: react-type-animation
-- **Deployment**: Vercel (zero-config)
+- **Framework:** Next.js 14 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **Icons:** Lucide React
+- **Deployment:** Vercel
 
 ## Features
 
 - Animated loading screen
-- Aurora background + floating particle system
-- Mouse glow effect
-- Magnetic buttons
-- Smooth scroll navigation
-- Typing animation hero
-- Interactive project cards with expand/collapse
-- Google Skill Badges gallery
-- GitHub profile with pinned repos
-- Animated contact form (opens native email client)
-- Fully responsive (mobile-first)
-- SEO optimized
-- Accessible (keyboard nav, aria labels, reduced motion respected)
+- Aurora background and floating particles
+- Responsive navigation and smooth scrolling
+- Animated hero section with typing effects
+- About section with career goals and technical interests
+- Education and internship timeline
+- Skills and technologies showcase
+- Interactive project cards
+- Google Cloud skill badges
+- GitHub profile integration
+- Internship certificates and offer letters
+- Resume viewing and downloading
+- Contact and social links
+- Responsive design for desktop and mobile
+
+## Projects
+
+Some of the projects featured in this portfolio:
+
+- **Parkinson's Disease Detection:** Machine learning-based disease prediction using voice features.
+- **Smart Drain IoT Monitoring:** An IoT-based system for drainage monitoring and blockage detection.
+- **HelpNearby:** A location-based platform connecting daily wage workers with employers.
+- **DeivaBot:** A Python-based chatbot using NLP and TF-IDF similarity.
+
+## Tech Skills
+
+Python, Machine Learning, Deep Learning, NLP, TensorFlow, PyTorch, Scikit-learn, NumPy, Pandas, SQL, React, Node.js, IoT, and Git.
 
 ## Getting Started
 
 ### Prerequisites
-- Node.js 18+ 
-- npm or yarn
 
-### Local Development
+- Node.js 18.17 or later
+- npm
+
+### Installation
 
 ```bash
-# 1. Install dependencies
+git clone https://github.com/DEIVA-LAKSHMEE-AI/My_Portfolio.git
+cd My_Portfolio
 npm install
+```
 
-# 2. Start dev server
+### Run locally
+
+```bash
 npm run dev
-
-# 3. Open http://localhost:3000
 ```
 
-### Production Build
+Open http://localhost:3000 in your browser.
+
+### Production build
 
 ```bash
 npm run build
 ```
 
-This generates a static export in the `out/` folder (ready for Vercel, Netlify, or any static host).
+## Deployment
 
-## Deploy to Vercel (Recommended)
+This project is configured for deployment through Vercel.
 
-### Option A — GitHub + Vercel (Best)
+1. Import the GitHub repository into Vercel.
+2. Allow Vercel to detect the Next.js framework.
+3. Deploy the project.
+4. Access the generated public website URL.
 
-1. Push this project to a GitHub repository
-2. Go to [vercel.com](https://vercel.com) and sign in
-3. Click **"Add New Project"** → Import your GitHub repo
-4. Vercel auto-detects Next.js — click **Deploy**
-5. Your portfolio is live in ~60 seconds at `your-name.vercel.app`
+## Repository Structure
 
-### Option B — Vercel CLI
-
-```bash
-# Install Vercel CLI
-npm i -g vercel
-
-# Deploy
-vercel
-
-# Follow the prompts — select:
-# Framework: Next.js
-# Build command: npm run build
-# Output directory: out
-```
-
-### Option C — Drag & Drop (Vercel)
-
-```bash
-npm run build
-# Drag the `out/` folder to vercel.com/new
-```
-
-## Project Structure
-
-```
-portfolio/
+```text
+My_Portfolio/
+├── public/
+│   └── resume.pdf
 ├── src/
 │   ├── app/
-│   │   ├── layout.tsx        # Root layout + SEO metadata
-│   │   ├── page.tsx          # Main page (assembles all sections)
-│   │   └── globals.css       # Global styles, animations, aurora
 │   ├── components/
 │   │   ├── layout/
-│   │   │   ├── Navbar.tsx    # Sticky nav with active section tracking
-│   │   │   └── Footer.tsx    # Footer with social links + quote
 │   │   ├── sections/
-│   │   │   ├── Hero.tsx      # Cinematic hero with typing animation
-│   │   │   ├── About.tsx     # Bio, timeline, skills grid
-│   │   │   ├── Projects.tsx  # Interactive project cards
-│   │   │   ├── Badges.tsx    # Google badges + certificates + videos
-│   │   │   ├── GitHub.tsx    # Pinned repos + language stats
-│   │   │   └── Contact.tsx   # Contact form + social links
 │   │   └── ui/
-│   │       ├── LoadingScreen.tsx    # Animated loading screen
-│   │       └── AuroraBackground.tsx # Aurora orbs + particles + mouse glow
 │   ├── lib/
-│   │   ├── data.ts           # All portfolio data (projects, badges, timeline)
-│   │   └── utils.ts          # cn() utility
 │   └── types/
-│       └── index.ts          # TypeScript interfaces
-├── public/                   # Static assets
-├── tailwind.config.ts
-├── tsconfig.json
+├── .gitignore
+├── package.json
+├── package-lock.json
 ├── next.config.js
-└── package.json
+├── tailwind.config.ts
+└── tsconfig.json
 ```
 
-## Customization
+## Connect With Me
 
-All personal data is centralized in `src/lib/data.ts`. To update:
-- **Projects**: Edit the `projects` array
-- **Skills**: Edit the `skillGroups` array  
-- **Timeline**: Edit the `timeline` array
-- **Badges**: Edit the `googleBadges` array
-
-## Performance
-
-- Static export → CDN-cached, instant loads
-- Dynamic imports for heavy components (loading screen, particles)
-- Scroll-triggered animations (IntersectionObserver)
-- Lazy rendering prevents layout thrash
+- **GitHub:** https://github.com/DEIVA-LAKSHMEE-AI
+- **LinkedIn:** https://www.linkedin.com/in/deiva-lakshmee-ai/
+- **Email:** deiva.a.official@gmail.com
 
 ## License
 
-MIT — feel free to adapt for your own portfolio.
+MIT
